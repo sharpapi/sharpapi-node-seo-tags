@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 
 /**
  * Service for generating SEO tags using SharpAPI.com
@@ -10,7 +11,7 @@ class SharpApiSeoTagsService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-seo-tags/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -27,7 +28,7 @@ class SharpApiSeoTagsService extends SharpApiCoreService {
     if (language) data.language = language;
     if (voiceTone) data.voice_tone = voiceTone;
 
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.SEO_GENERATE_TAGS.url, data);
+    const response = await this.makeRequest('POST', '/seo/generate_tags', data);
     return this.parseStatusUrl(response);
   }
 }
