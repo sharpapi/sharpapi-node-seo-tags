@@ -9,6 +9,8 @@
 
 **SharpAPI SEO Tags Generator** creates optimized meta tags, descriptions, and social media tags based on content. Improves search engine rankings and social media presence.
 
+Learn more about the [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -147,6 +149,12 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 - [@sharpapi/sharpapi-node-generate-keywords](https://www.npmjs.com/package/@sharpapi/sharpapi-node-generate-keywords)
 - [@sharpapi/sharpapi-node-summarize-text](https://www.npmjs.com/package/@sharpapi/sharpapi-node-summarize-text)
 - [@sharpapi/sharpapi-node-product-description](https://www.npmjs.com/package/@sharpapi/sharpapi-node-product-description)
+
+Related APIs on SharpAPI.com:
+
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [Product Description Generator API](https://sharpapi.com/en/catalog/ai/e-commerce/product-description-generator)
 
 ---
 
